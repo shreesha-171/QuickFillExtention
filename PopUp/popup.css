@@ -1,0 +1,305 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 350px;
+    font-family:
+        Arial,
+        sans-serif;
+    background: #f7f7f8;
+    color: #111827;
+}
+
+.container {
+    padding: 20px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.logo {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #111827;
+    font-size: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.header p {
+    margin: 3px 0 0;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+
+    opacity: 0.9;
+
+}
+
+
+.primary-button {
+
+    background: #111827;
+
+    color: white;
+
+}
+
+
+.save-button {
+
+    background: #16a34a;
+
+    color: white;
+
+}
+
+
+/* DETECTED FIELDS */
+
+#results {
+
+    margin-top: 15px;
+
+}
+
+
+.field {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 9px;
+
+    margin-bottom: 6px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 7px;
+
+    background: white;
+
+}
+
+
+.field input {
+
+    width: 16px;
+
+    height: 16px;
+
+}
+
+
+.field-info {
+
+    flex: 1;
+
+}
+
+
+.field-name {
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.field-value {
+
+    margin-top: 3px;
+
+    font-size: 11px;
+
+    color: #6b7280;
+
+    overflow: hidden;
+
+    white-space: nowrap;
+
+    text-overflow: ellipsis;
+
+}
+
+
+/* SAVE SECTION */
+
+.save-section {
+
+    margin-top: 15px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid #e5e7eb;
+
+}
+
+
+.save-section input {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 8px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 7px;
+
+    outline: none;
+
+}
+
+
+.save-section input:focus {
+
+    border-color: #111827;
+
+}
+
+
+/* SAVED ENTRIES */
+
+.saved-section {
+
+    margin-top: 20px;
+
+}
+
+
+.saved-section h2 {
+
+    margin: 0 0 10px;
+
+    font-size: 13px;
+
+}
+
+
+.saved-entry {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 8px;
+
+    padding: 10px;
+
+    margin-bottom: 7px;
+
+    border: 1px solid #e5e7eb;
+
+    border-radius: 8px;
+
+    background: white;
+
+}
+
+
+.entry-info {
+
+    flex: 1;
+
+}
+
+
+.entry-name {
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+}
+
+
+.entry-count {
+
+    margin-top: 3px;
+
+    font-size: 10px;
+
+    color: #6b7280;
+
+}
+
+
+.fill-button {
+
+    width: auto;
+
+    padding: 7px 10px;
+
+    background: #111827;
+
+    color: white;
+
+    font-size: 11px;
+
+}
+
+
+.delete-button {
+
+    width: auto;
+
+    padding: 7px 8px;
+
+    background: #fee2e2;
+
+    color: #b91c1c;
+
+    font-size: 11px;
+
+}
+
+.empty {
+    margin: 0;
+    font-size: 11px;
+    color: #9ca3af;
+}
+
+.status {
+    min-height: 18px;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 11px;
+    color: #16a34a;
+}
+
+.hidden {
+    display: none;
+}

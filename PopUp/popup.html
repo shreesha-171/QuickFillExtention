@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>QuickFill</title>
+
+    <link
+        rel="stylesheet"
+        href="popup.css">
+
+</head>
+
+<body>
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+
+        <div class="logo">
+            ⚡
+        </div>
+
+        <div>
+
+            <h1>QuickFill</h1>
+
+            <p>
+                Smart local autofill
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- DETECT -->
+
+    <button
+        id="detectButton"
+        class="primary-button"
+    >
+
+        Detect Form
+
+    </button>
+
+
+
+    <!-- DETECTED FIELDS -->
+
+    <div id="results"></div>
+
+
+
+    <!-- SAVE -->
+
+    <div
+        id="saveSection"
+        class="save-section hidden"
+    >
+
+        <input
+            type="text"
+            id="entryName"
+            placeholder="Entry name (e.g. Personal)"
+        >
+
+
+        <button
+            id="saveButton"
+            class="save-button"
+        >
+
+            Save Selected Entries
+
+        </button>
+
+    </div>
+
+
+
+    <!-- SAVED ENTRIES -->
+
+    <div class="saved-section">
+
+        <h2>
+            Saved Entries
+        </h2>
+
+
+        <div id="savedEntries">
+
+            <p class="empty">
+                No saved entries yet.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- STATUS -->
+
+    <div
+        id="status"
+        class="status"
+    ></div>
+
+
+</div>
+
+
+<script src="popup.js"></script>
+
+</body>
+
+</html>
